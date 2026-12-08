@@ -22,3 +22,5 @@ Open `index.html` in a browser. No build tools or dependencies are required.
 This is a design/demo concept. Confirm the business owner's permission and verify the exact address, phone/WhatsApp number, opening hours, actual menu, prices and food photographs. The menu categories are intentionally generic and no prices or unverified claims are shown.
 
 Food photography currently loads from Unsplash over the internet.
+
+Updated website deployment.
